@@ -1,0 +1,3998 @@
+[
+  {
+    "id": "S_ISARTOR",
+    "name": "Isartor",
+    "lat": 48.1365,
+    "lon": 11.5837,
+    "children": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S6",
+      "S7",
+      "S8"
+    ],
+    "neighbors": [
+      {
+        "to": "S_ROSENHEIMER_PLATZ",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "S_MARIENPLATZ",
+        "distance": 0.6,
+        "time": 2,
+        "price_estimate": 1.1
+      }
+    ]
+  },
+  {
+    "id": "S_OSTBAHNHOF",
+    "name": "Ostbahnhof",
+    "lat": 48.1272,
+    "lon": 11.6042,
+    "children": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7",
+      "S8"
+    ],
+    "neighbors": [
+      {
+        "to": "S_ROSENHEIMER_PLATZ",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "S_LEUCHTENBERGRING",
+        "distance": 1.1,
+        "time": 3,
+        "price_estimate": 1.5
+      },
+      {
+        "to": "S_GIESING",
+        "distance": 3.7,
+        "time": 5,
+        "price_estimate": 3.0
+      },
+      {
+        "to": "U_OSTBAHNHOF",
+        "distance": 0,
+        "time": 5,
+        "price_estimate": 0
+      }
+    ]
+  },
+  {
+    "id": "U_THERESIENWIESE",
+    "name": "Theresienwiese",
+    "lat": 48.1375,
+    "lon": 11.5536,
+    "children": [
+      "U4",
+      "U5"
+    ],
+    "neighbors": [
+      {
+        "to": "U_SCHWANTHALERHOEHE",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      },
+      {
+        "to": "U_HAUPTBAHNHOF_U45",
+        "distance": 1.2,
+        "time": 3,
+        "price_estimate": 1.6
+      }
+    ]
+  },
+  {
+    "id": "U_SCHWANTHALERHOEHE",
+    "name": "Schwanthalerhöhe",
+    "lat": 48.1352,
+    "lon": 11.5456,
+    "children": [
+      "U4",
+      "U5"
+    ],
+    "neighbors": [
+      {
+        "to": "U_THERESIENWIESE",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      },
+      {
+        "to": "U_HEIMERANPLATZ",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "U_HEIMERANPLATZ",
+    "name": "Heimeranplatz",
+    "lat": 48.1334,
+    "lon": 11.5365,
+    "children": [
+      "U4",
+      "U5"
+    ],
+    "neighbors": [
+      {
+        "to": "U_SCHWANTHALERHOEHE",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_WESTENDSTRASSE",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      }
+    ]
+  },
+  {
+    "id": "U_WESTENDSTRASSE",
+    "name": "Westendstraße",
+    "lat": 48.1305,
+    "lon": 11.5275,
+    "children": [
+      "U4",
+      "U5"
+    ],
+    "neighbors": [
+      {
+        "to": "U_HEIMERANPLATZ",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_LAIMER_PLATZ",
+        "distance": 1.0,
+        "time": 3,
+        "price_estimate": 1.4
+      },
+      {
+        "to": "U_FRIEDENHEIMER_STRASSE",
+        "distance": 1.3,
+        "time": 3,
+        "price_estimate": 1.7
+      }
+    ]
+  },
+  {
+    "id": "U_LAIMER_PLATZ",
+    "name": "Laimer Platz",
+    "lat": 48.1285,
+    "lon": 11.5182,
+    "children": [
+      "U5"
+    ],
+    "neighbors": [
+      {
+        "to": "U_WESTENDSTRASSE",
+        "distance": 1.0,
+        "time": 3,
+        "price_estimate": 1.4
+      },
+      {
+        "to": "U_FRIEDENHEIMER_STRASSE",
+        "distance": 0.6,
+        "time": 2,
+        "price_estimate": 1.0
+      }
+    ]
+  },
+  {
+    "id": "U_FRIEDENHEIMER_STRASSE",
+    "name": "Friedenheimer Straße",
+    "lat": 48.1295,
+    "lon": 11.5125,
+    "children": [
+      "U5"
+    ],
+    "neighbors": [
+      {
+        "to": "U_LAIMER_PLATZ",
+        "distance": 0.6,
+        "time": 2,
+        "price_estimate": 1.0
+      },
+      {
+        "to": "U_WESTENDSTRASSE",
+        "distance": 1.3,
+        "time": 3,
+        "price_estimate": 1.7
+      }
+    ]
+  },
+  {
+    "id": "U_LEHEL",
+    "name": "Lehel",
+    "lat": 48.1398,
+    "lon": 11.5845,
+    "children": [
+      "U4",
+      "U5"
+    ],
+    "neighbors": [
+      {
+        "to": "U_MAX_WEBER_PLATZ",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.4
+      },
+      {
+        "to": "U_ODEONSPLATZ_U45",
+        "distance": 0.6,
+        "time": 2,
+        "price_estimate": 1.1
+      }
+    ]
+  },
+  {
+    "id": "U_MAX_WEBER_PLATZ",
+    "name": "Max-Weber-Platz",
+    "lat": 48.1357,
+    "lon": 11.5954,
+    "children": [
+      "U4",
+      "U5"
+    ],
+    "neighbors": [
+      {
+        "to": "U_LEHEL",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.4
+      },
+      {
+        "to": "U_OSTBAHNHOF",
+        "distance": 1.1,
+        "time": 3,
+        "price_estimate": 1.5
+      },
+      {
+        "to": "U_PRINZREGENTENPLATZ",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "U_PRINZREGENTENPLATZ",
+    "name": "Prinzregentenplatz",
+    "lat": 48.1402,
+    "lon": 11.6041,
+    "children": [
+      "U4"
+    ],
+    "neighbors": [
+      {
+        "to": "U_MAX_WEBER_PLATZ",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_BOEHMERWALDPLATZ",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      }
+    ]
+  },
+  {
+    "id": "U_BOEHMERWALDPLATZ",
+    "name": "Böhmerwaldplatz",
+    "lat": 48.1435,
+    "lon": 11.6112,
+    "children": [
+      "U4"
+    ],
+    "neighbors": [
+      {
+        "to": "U_PRINZREGENTENPLATZ",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      },
+      {
+        "to": "U_RICHARD_STRAUSS_STRASSE",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "U_RICHARD_STRAUSS_STRASSE",
+    "name": "Richard-Strauss-Straße",
+    "lat": 48.1472,
+    "lon": 11.619,
+    "children": [
+      "U4"
+    ],
+    "neighbors": [
+      {
+        "to": "U_BOEHMERWALDPLATZ",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_ARABELLAPARK",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      }
+    ]
+  },
+  {
+    "id": "U_ARABELLAPARK",
+    "name": "Arabellapark",
+    "lat": 48.1512,
+    "lon": 11.624,
+    "children": [
+      "U4"
+    ],
+    "neighbors": [
+      {
+        "to": "U_RICHARD_STRAUSS_STRASSE",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      }
+    ]
+  },
+  {
+    "id": "U_GOETHEPLATZ",
+    "name": "Goetheplatz",
+    "lat": 48.1296,
+    "lon": 11.5628,
+    "children": [
+      "U3",
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_POCCISTRASSE",
+        "distance": 0.6,
+        "time": 2,
+        "price_estimate": 1.0
+      },
+      {
+        "to": "U_SENDLINGER_TOR_U36",
+        "distance": 0.5,
+        "time": 1,
+        "price_estimate": 0.9
+      }
+    ]
+  },
+  {
+    "id": "U_POCCISTRASSE",
+    "name": "Poccistraße",
+    "lat": 48.1252,
+    "lon": 11.5584,
+    "children": [
+      "U3",
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_GOETHEPLATZ",
+        "distance": 0.6,
+        "time": 2,
+        "price_estimate": 1.0
+      },
+      {
+        "to": "U_IMPLERSTRASSE",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      }
+    ]
+  },
+  {
+    "id": "U_IMPLERSTRASSE",
+    "name": "Implerstraße",
+    "lat": 48.1194,
+    "lon": 11.5531,
+    "children": [
+      "U3",
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_POCCISTRASSE",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      },
+      {
+        "to": "U_BRUDERMUHLSTRASSE",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_HARRAS_NEW",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      }
+    ]
+  },
+  {
+    "id": "U_BRUDERMUHLSTRASSE",
+    "name": "Brudermühlstraße",
+    "lat": 48.1123,
+    "lon": 11.5492,
+    "children": [
+      "U3"
+    ],
+    "neighbors": [
+      {
+        "to": "U_IMPLERSTRASSE",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_THALKIRCHEN",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      }
+    ]
+  },
+  {
+    "id": "U_THALKIRCHEN",
+    "name": "Thalkirchen",
+    "lat": 48.1047,
+    "lon": 11.5445,
+    "children": [
+      "U3"
+    ],
+    "neighbors": [
+      {
+        "to": "U_BRUDERMUHLSTRASSE",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_OBERSENDLING",
+        "distance": 1.0,
+        "time": 3,
+        "price_estimate": 1.4
+      }
+    ]
+  },
+  {
+    "id": "U_OBERSENDLING",
+    "name": "Obersendling",
+    "lat": 48.0951,
+    "lon": 11.539,
+    "children": [
+      "U3"
+    ],
+    "neighbors": [
+      {
+        "to": "U_THALKIRCHEN",
+        "distance": 1.0,
+        "time": 3,
+        "price_estimate": 1.4
+      },
+      {
+        "to": "U_AIDENBACHSTRASSE",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "U_AIDENBACHSTRASSE",
+    "name": "Aidenbachstraße",
+    "lat": 48.0878,
+    "lon": 11.534,
+    "children": [
+      "U3"
+    ],
+    "neighbors": [
+      {
+        "to": "U_OBERSENDLING",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_MACHTLFINGER_STRASSE",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      }
+    ]
+  },
+  {
+    "id": "U_MACHTLFINGER_STRASSE",
+    "name": "Machtlfinger Straße",
+    "lat": 48.0795,
+    "lon": 11.5285,
+    "children": [
+      "U3"
+    ],
+    "neighbors": [
+      {
+        "to": "U_AIDENBACHSTRASSE",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_FORSTENRIEDER_ALLEE",
+        "distance": 1.0,
+        "time": 3,
+        "price_estimate": 1.4
+      }
+    ]
+  },
+  {
+    "id": "U_FORSTENRIEDER_ALLEE",
+    "name": "Forstenrieder Allee",
+    "lat": 48.0705,
+    "lon": 11.522,
+    "children": [
+      "U3"
+    ],
+    "neighbors": [
+      {
+        "to": "U_MACHTLFINGER_STRASSE",
+        "distance": 1.0,
+        "time": 3,
+        "price_estimate": 1.4
+      },
+      {
+        "to": "U_BASLER_STRASSE",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      }
+    ]
+  },
+  {
+    "id": "U_BASLER_STRASSE",
+    "name": "Basler Straße",
+    "lat": 48.0623,
+    "lon": 11.515,
+    "children": [
+      "U3"
+    ],
+    "neighbors": [
+      {
+        "to": "U_FORSTENRIEDER_ALLEE",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_FUERSTENRIED_WEST",
+        "distance": 1.1,
+        "time": 3,
+        "price_estimate": 1.5
+      }
+    ]
+  },
+  {
+    "id": "U_FUERSTENRIED_WEST",
+    "name": "Fürstenried West",
+    "lat": 48.054,
+    "lon": 11.507,
+    "children": [
+      "U3"
+    ],
+    "neighbors": [
+      {
+        "to": "U_BASLER_STRASSE",
+        "distance": 1.1,
+        "time": 3,
+        "price_estimate": 1.5
+      }
+    ]
+  },
+  {
+    "id": "U_PARTNACHPLATZ",
+    "name": "Partnachplatz",
+    "lat": 48.1081,
+    "lon": 11.5375,
+    "children": [
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_WESTPARK",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_HARRAS_NEW",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      }
+    ]
+  },
+  {
+    "id": "U_WESTPARK",
+    "name": "Westpark",
+    "lat": 48.101,
+    "lon": 11.5298,
+    "children": [
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_PARTNACHPLATZ",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_HOLZAPFELKREUTH",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      }
+    ]
+  },
+  {
+    "id": "U_HOLZAPFELKREUTH",
+    "name": "Holzapfelkreuth",
+    "lat": 48.0925,
+    "lon": 11.522,
+    "children": [
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_WESTPARK",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_HADERNER_STERN",
+        "distance": 1.0,
+        "time": 3,
+        "price_estimate": 1.4
+      }
+    ]
+  },
+  {
+    "id": "U_HADERNER_STERN",
+    "name": "Haderner Stern",
+    "lat": 48.084,
+    "lon": 11.512,
+    "children": [
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_HOLZAPFELKREUTH",
+        "distance": 1.0,
+        "time": 3,
+        "price_estimate": 1.4
+      },
+      {
+        "to": "U_GROSSHADERN",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      }
+    ]
+  },
+  {
+    "id": "U_GROSSHADERN",
+    "name": "Großhadern",
+    "lat": 48.076,
+    "lon": 11.504,
+    "children": [
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_HADERNER_STERN",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_KLINIKUM_GROSSHADERN",
+        "distance": 0.6,
+        "time": 1,
+        "price_estimate": 1.0
+      }
+    ]
+  },
+  {
+    "id": "U_KLINIKUM_GROSSHADERN",
+    "name": "Klinikum Großhadern",
+    "lat": 48.072,
+    "lon": 11.499,
+    "children": [
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_GROSSHADERN",
+        "distance": 0.6,
+        "time": 1,
+        "price_estimate": 1.0
+      }
+    ]
+  },
+  {
+    "id": "U_FRAUNHOFERSTRASSE",
+    "name": "Fraunhoferstraße",
+    "lat": 48.1289,
+    "lon": 11.5741,
+    "children": [
+      "U1",
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_KOLUMBUSPLATZ",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_SENDLINGER_TOR_U12",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "U_KOLUMBUSPLATZ",
+    "name": "Kolumbusplatz",
+    "lat": 48.1231,
+    "lon": 11.5806,
+    "children": [
+      "U1",
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_FRAUNHOFERSTRASSE",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_CANDIDPLATZ",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      },
+      {
+        "to": "U_SILBERHORNSTRASSE",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      }
+    ]
+  },
+  {
+    "id": "U_CANDIDPLATZ",
+    "name": "Candidplatz",
+    "lat": 48.1168,
+    "lon": 11.5839,
+    "children": [
+      "U1"
+    ],
+    "neighbors": [
+      {
+        "to": "U_KOLUMBUSPLATZ",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      },
+      {
+        "to": "U_WETTERSTEINPLATZ",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "U_WETTERSTEINPLATZ",
+    "name": "Wettersteinplatz",
+    "lat": 48.1095,
+    "lon": 11.5865,
+    "children": [
+      "U1"
+    ],
+    "neighbors": [
+      {
+        "to": "U_CANDIDPLATZ",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_ST_QUIRIN_PLATZ",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      }
+    ]
+  },
+  {
+    "id": "U_ST_QUIRIN_PLATZ",
+    "name": "St.-Quirin-Platz",
+    "lat": 48.1012,
+    "lon": 11.588,
+    "children": [
+      "U1"
+    ],
+    "neighbors": [
+      {
+        "to": "U_WETTERSTEINPLATZ",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_MANGFALLPLATZ",
+        "distance": 1.0,
+        "time": 3,
+        "price_estimate": 1.4
+      }
+    ]
+  },
+  {
+    "id": "U_MANGFALLPLATZ",
+    "name": "Mangfallplatz",
+    "lat": 48.092,
+    "lon": 11.591,
+    "children": [
+      "U1"
+    ],
+    "neighbors": [
+      {
+        "to": "U_ST_QUIRIN_PLATZ",
+        "distance": 1.0,
+        "time": 3,
+        "price_estimate": 1.4
+      }
+    ]
+  },
+  {
+    "id": "U_SILBERHORNSTRASSE",
+    "name": "Silberhornstraße",
+    "lat": 48.116,
+    "lon": 11.577,
+    "children": [
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_KOLUMBUSPLATZ",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_UNTERSBERGSTRASSE",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      }
+    ]
+  },
+  {
+    "id": "U_UNTERSBERGSTRASSE",
+    "name": "Untersbergstraße",
+    "lat": 48.1098,
+    "lon": 11.574,
+    "children": [
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_SILBERHORNSTRASSE",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      },
+      {
+        "to": "U_GIESING_NEW",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "U_KARL_PREIS_PLATZ",
+    "name": "Karl-Preis-Platz",
+    "lat": 48.0955,
+    "lon": 11.565,
+    "children": [
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_GIESING_NEW",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_INNSBRUCKER_RING_U2",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "U_JOSEFSBURG",
+    "name": "Josephsburg",
+    "lat": 48.1195,
+    "lon": 11.618,
+    "children": [
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_KREILLERSTRASSE",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_INNSBRUCKER_RING_U2",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      }
+    ]
+  },
+  {
+    "id": "U_KREILLERSTRASSE",
+    "name": "Kreillerstraße",
+    "lat": 48.1245,
+    "lon": 11.626,
+    "children": [
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_JOSEFSBURG",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_TRUDERING",
+        "distance": 1.0,
+        "time": 3,
+        "price_estimate": 1.4
+      }
+    ]
+  },
+  {
+    "id": "U_TRUDERING",
+    "name": "Trudering (U-Bahn)",
+    "lat": 48.1253,
+    "lon": 11.639,
+    "children": [
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_KREILLERSTRASSE",
+        "distance": 1.0,
+        "time": 3,
+        "price_estimate": 1.4
+      },
+      {
+        "to": "U_MOOSFELD",
+        "distance": 1.2,
+        "time": 3,
+        "price_estimate": 1.6
+      }
+    ]
+  },
+  {
+    "id": "U_MOOSFELD",
+    "name": "Moosfeld",
+    "lat": 48.131,
+    "lon": 11.652,
+    "children": [
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_TRUDERING",
+        "distance": 1.2,
+        "time": 3,
+        "price_estimate": 1.6
+      },
+      {
+        "to": "U_MESSESTADT_WEST",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      }
+    ]
+  },
+  {
+    "id": "U_MESSESTADT_WEST",
+    "name": "Messestadt West",
+    "lat": 48.135,
+    "lon": 11.663,
+    "children": [
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_MOOSFELD",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_MESSESTADT_OST",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "U_MESSESTADT_OST",
+    "name": "Messestadt Ost",
+    "lat": 48.134,
+    "lon": 11.672,
+    "children": [
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_MESSESTADT_WEST",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "U_MICHAELIBAD",
+    "name": "Michaelibad",
+    "lat": 48.108,
+    "lon": 11.624,
+    "children": [
+      "U5"
+    ],
+    "neighbors": [
+      {
+        "to": "U_QUIDDE_STRASSE",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_INNSBRUCKER_RING_U5",
+        "distance": 1.1,
+        "time": 3,
+        "price_estimate": 1.5
+      }
+    ]
+  },
+  {
+    "id": "U_QUIDDE_STRASSE",
+    "name": "Quiddestraße",
+    "lat": 48.101,
+    "lon": 11.633,
+    "children": [
+      "U5"
+    ],
+    "neighbors": [
+      {
+        "to": "U_MICHAELIBAD",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_NEUPERLACH_ZENTRUM",
+        "distance": 1.0,
+        "time": 3,
+        "price_estimate": 1.4
+      }
+    ]
+  },
+  {
+    "id": "U_NEUPERLACH_ZENTRUM",
+    "name": "Neuperlach Zentrum",
+    "lat": 48.093,
+    "lon": 11.642,
+    "children": [
+      "U5"
+    ],
+    "neighbors": [
+      {
+        "to": "U_QUIDDE_STRASSE",
+        "distance": 1.0,
+        "time": 3,
+        "price_estimate": 1.4
+      },
+      {
+        "to": "U_THERESE_GIEHSE_ALLEE",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      }
+    ]
+  },
+  {
+    "id": "U_THERESE_GIEHSE_ALLEE",
+    "name": "Therese-Giehse-Allee",
+    "lat": 48.086,
+    "lon": 11.647,
+    "children": [
+      "U5"
+    ],
+    "neighbors": [
+      {
+        "to": "U_NEUPERLACH_ZENTRUM",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      },
+      {
+        "to": "U_NEUPERLACH_SUED",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "U_NEUPERLACH_SUED",
+    "name": "Neuperlach Süd",
+    "lat": 48.0783,
+    "lon": 11.652,
+    "children": [
+      "U5"
+    ],
+    "neighbors": [
+      {
+        "to": "U_THERESE_GIEHSE_ALLEE",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "U_UNIVERSITAET",
+    "name": "Universität",
+    "lat": 48.1501,
+    "lon": 11.5805,
+    "children": [
+      "U3",
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_GISELASTRASSE",
+        "distance": 0.6,
+        "time": 2,
+        "price_estimate": 1.0
+      },
+      {
+        "to": "U_ODEONSPLATZ_U36",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.4
+      }
+    ]
+  },
+  {
+    "id": "U_GISELASTRASSE",
+    "name": "Giselastraße",
+    "lat": 48.1548,
+    "lon": 11.585,
+    "children": [
+      "U3",
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_UNIVERSITAET",
+        "distance": 0.6,
+        "time": 2,
+        "price_estimate": 1.0
+      },
+      {
+        "to": "U_MUENCHNER_FREIHEIT",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      }
+    ]
+  },
+  {
+    "id": "U_MUENCHNER_FREIHEIT",
+    "name": "Münchner Freiheit",
+    "lat": 48.1611,
+    "lon": 11.588,
+    "children": [
+      "U3",
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_GISELASTRASSE",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      },
+      {
+        "to": "U_BONNER_PLATZ",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_DIETLINDENSTRASSE",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "U_BONNER_PLATZ",
+    "name": "Bonner Platz",
+    "lat": 48.168,
+    "lon": 11.593,
+    "children": [
+      "U3"
+    ],
+    "neighbors": [
+      {
+        "to": "U_MUENCHNER_FREIHEIT",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_SCHEIDPLATZ_U3",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "U_HOHENZOLLERNPLATZ",
+    "name": "Hohenzollernplatz",
+    "lat": 48.167,
+    "lon": 11.565,
+    "children": [
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_JOSEPHSPLATZ",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_SCHEIDPLATZ_U2",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      }
+    ]
+  },
+  {
+    "id": "U_JOSEPHSPLATZ",
+    "name": "Josephsplatz",
+    "lat": 48.1595,
+    "lon": 11.559,
+    "children": [
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_HOHENZOLLERNPLATZ",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_THERESIENSTRASSE",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      }
+    ]
+  },
+  {
+    "id": "U_THERESIENSTRASSE",
+    "name": "Theresienstraße",
+    "lat": 48.1525,
+    "lon": 11.554,
+    "children": [
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_JOSEPHSPLATZ",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      },
+      {
+        "to": "U_KOENIGSPLATZ",
+        "distance": 0.6,
+        "time": 2,
+        "price_estimate": 1.0
+      }
+    ]
+  },
+  {
+    "id": "U_KOENIGSPLATZ",
+    "name": "Königsplatz",
+    "lat": 48.147,
+    "lon": 11.565,
+    "children": [
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_THERESIENSTRASSE",
+        "distance": 0.6,
+        "time": 2,
+        "price_estimate": 1.0
+      },
+      {
+        "to": "U_HAUPTBAHNHOF_U12",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "U_DIETLINDENSTRASSE",
+    "name": "Dietlindenstraße",
+    "lat": 48.1655,
+    "lon": 11.594,
+    "children": [
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_MUENCHNER_FREIHEIT",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_NORDFRIEDHOF",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      }
+    ]
+  },
+  {
+    "id": "U_NORDFRIEDHOF",
+    "name": "Nordfriedhof",
+    "lat": 48.173,
+    "lon": 11.596,
+    "children": [
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_DIETLINDENSTRASSE",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_ALTE_HEIDE",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "U_ALTE_HEIDE",
+    "name": "Alte Heide",
+    "lat": 48.18,
+    "lon": 11.599,
+    "children": [
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_NORDFRIEDHOF",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_STUDENTENSTADT",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      }
+    ]
+  },
+  {
+    "id": "U_STUDENTENSTADT",
+    "name": "Studentenstadt",
+    "lat": 48.186,
+    "lon": 11.604,
+    "children": [
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_ALTE_HEIDE",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_FREIMANN",
+        "distance": 1.0,
+        "time": 3,
+        "price_estimate": 1.4
+      }
+    ]
+  },
+  {
+    "id": "U_FREIMANN",
+    "name": "Freimann",
+    "lat": 48.194,
+    "lon": 11.613,
+    "children": [
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_STUDENTENSTADT",
+        "distance": 1.0,
+        "time": 3,
+        "price_estimate": 1.4
+      },
+      {
+        "to": "U_KIEFERNGARTEN",
+        "distance": 1.1,
+        "time": 3,
+        "price_estimate": 1.5
+      }
+    ]
+  },
+  {
+    "id": "U_KIEFERNGARTEN",
+    "name": "Kieferngarten",
+    "lat": 48.202,
+    "lon": 11.623,
+    "children": [
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_FREIMANN",
+        "distance": 1.1,
+        "time": 3,
+        "price_estimate": 1.5
+      },
+      {
+        "to": "U_FROTTMANING",
+        "distance": 1.2,
+        "time": 3,
+        "price_estimate": 1.6
+      }
+    ]
+  },
+  {
+    "id": "U_FROTTMANING",
+    "name": "Fröttmaning",
+    "lat": 48.212,
+    "lon": 11.619,
+    "children": [
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_KIEFERNGARTEN",
+        "distance": 1.2,
+        "time": 3,
+        "price_estimate": 1.6
+      },
+      {
+        "to": "U_GARCHING_HOCHBRUECK",
+        "distance": 1.5,
+        "time": 4,
+        "price_estimate": 1.9
+      }
+    ]
+  },
+  {
+    "id": "U_GARCHING_HOCHBRUECK",
+    "name": "Garching-Hochbrück",
+    "lat": 48.227,
+    "lon": 11.629,
+    "children": [
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_FROTTMANING",
+        "distance": 1.5,
+        "time": 4,
+        "price_estimate": 1.9
+      },
+      {
+        "to": "U_GARCHING",
+        "distance": 1.6,
+        "time": 4,
+        "price_estimate": 2.0
+      }
+    ]
+  },
+  {
+    "id": "U_GARCHING",
+    "name": "Garching",
+    "lat": 48.244,
+    "lon": 11.638,
+    "children": [
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_GARCHING_HOCHBRUECK",
+        "distance": 1.6,
+        "time": 4,
+        "price_estimate": 2.0
+      },
+      {
+        "to": "U_GARCHING_FORSCHUNGSZENTRUM",
+        "distance": 1.4,
+        "time": 4,
+        "price_estimate": 1.8
+      }
+    ]
+  },
+  {
+    "id": "U_GARCHING_FORSCHUNGSZENTRUM",
+    "name": "Garching-Forschungszentrum",
+    "lat": 48.259,
+    "lon": 11.646,
+    "children": [
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_GARCHING",
+        "distance": 1.4,
+        "time": 4,
+        "price_estimate": 1.8
+      }
+    ]
+  },
+  {
+    "id": "U_PETUELRING",
+    "name": "Petuelring",
+    "lat": 48.177,
+    "lon": 11.563,
+    "children": [
+      "U3"
+    ],
+    "neighbors": [
+      {
+        "to": "U_OLYMPIAZENTRUM",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_SCHEIDPLATZ_U3",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      }
+    ]
+  },
+  {
+    "id": "U_OLYMPIAZENTRUM",
+    "name": "Olympiazentrum",
+    "lat": 48.174,
+    "lon": 11.551,
+    "children": [
+      "U3"
+    ],
+    "neighbors": [
+      {
+        "to": "U_PETUELRING",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_OBERWIESENFELD",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      }
+    ]
+  },
+  {
+    "id": "U_OBERWIESENFELD",
+    "name": "Oberwiesenfeld",
+    "lat": 48.178,
+    "lon": 11.542,
+    "children": [
+      "U3"
+    ],
+    "neighbors": [
+      {
+        "to": "U_OLYMPIAZENTRUM",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_OEZ_U3",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "U_GEORG_BRAUCHLE_RING",
+    "name": "Georg-Brauchle-Ring",
+    "lat": 48.185,
+    "lon": 11.527,
+    "children": [
+      "U1"
+    ],
+    "neighbors": [
+      {
+        "to": "U_WESTFRIEDHOF",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_OEZ_U1",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      }
+    ]
+  },
+  {
+    "id": "U_WESTFRIEDHOF",
+    "name": "Westfriedhof",
+    "lat": 48.181,
+    "lon": 11.517,
+    "children": [
+      "U1"
+    ],
+    "neighbors": [
+      {
+        "to": "U_GEORG_BRAUCHLE_RING",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_GERN",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "U_GERN",
+    "name": "Gern",
+    "lat": 48.177,
+    "lon": 11.509,
+    "children": [
+      "U1"
+    ],
+    "neighbors": [
+      {
+        "to": "U_WESTFRIEDHOF",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_ROTKREUZPLATZ",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      }
+    ]
+  },
+  {
+    "id": "U_ROTKREUZPLATZ",
+    "name": "Rotkreuzplatz",
+    "lat": 48.169,
+    "lon": 11.519,
+    "children": [
+      "U1"
+    ],
+    "neighbors": [
+      {
+        "to": "U_GERN",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_MAILLINGERSTRASSE",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      }
+    ]
+  },
+  {
+    "id": "U_MAILLINGERSTRASSE",
+    "name": "Maillingerstraße",
+    "lat": 48.162,
+    "lon": 11.524,
+    "children": [
+      "U1"
+    ],
+    "neighbors": [
+      {
+        "to": "U_ROTKREUZPLATZ",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      },
+      {
+        "to": "U_STIGLMAIERPLATZ",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "U_STIGLMAIERPLATZ",
+    "name": "Stiglmaierplatz",
+    "lat": 48.153,
+    "lon": 11.541,
+    "children": [
+      "U1"
+    ],
+    "neighbors": [
+      {
+        "to": "U_MAILLINGERSTRASSE",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_HAUPTBAHNHOF_U12",
+        "distance": 1.0,
+        "time": 3,
+        "price_estimate": 1.4
+      }
+    ]
+  },
+  {
+    "id": "U_MOOSACHER_ST_MARTINS_PLATZ",
+    "name": "Moosacher St.-Martins-Platz",
+    "lat": 48.1863,
+    "lon": 11.539,
+    "children": [
+      "U3"
+    ],
+    "neighbors": [
+      {
+        "to": "U_MOOSACH",
+        "distance": 1.0,
+        "time": 3,
+        "price_estimate": 1.4
+      },
+      {
+        "to": "U_OEZ_U3",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "S_MOOSACH_SBAHN",
+        "distance": 0,
+        "time": 5,
+        "price_estimate": 0
+      }
+    ]
+  },
+  {
+    "id": "U_MOOSACH",
+    "name": "Moosach (U-Bahn)",
+    "lat": 48.1863,
+    "lon": 11.515,
+    "children": [
+      "U3"
+    ],
+    "neighbors": [
+      {
+        "to": "U_MOOSACHER_ST_MARTINS_PLATZ",
+        "distance": 1.0,
+        "time": 3,
+        "price_estimate": 1.4
+      }
+    ]
+  },
+  {
+    "id": "U_HASENBERGL",
+    "name": "Hasenbergl",
+    "lat": 48.207,
+    "lon": 11.532,
+    "children": [
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_DUELFERSTRASSE",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_FELDMOCHING_NEW",
+        "distance": 1.0,
+        "time": 3,
+        "price_estimate": 1.4
+      }
+    ]
+  },
+  {
+    "id": "U_DUELFERSTRASSE",
+    "name": "Dülferstraße",
+    "lat": 48.198,
+    "lon": 11.538,
+    "children": [
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_HASENBERGL",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_HARTHOF",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "U_HARTHOF",
+    "name": "Harthof",
+    "lat": 48.19,
+    "lon": 11.545,
+    "children": [
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_DUELFERSTRASSE",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_AM_HART",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      }
+    ]
+  },
+  {
+    "id": "U_AM_HART",
+    "name": "Am Hart",
+    "lat": 48.184,
+    "lon": 11.553,
+    "children": [
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_HARTHOF",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_FRANKFURTER_RING",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      }
+    ]
+  },
+  {
+    "id": "U_FRANKFURTER_RING",
+    "name": "Frankfurter Ring",
+    "lat": 48.178,
+    "lon": 11.558,
+    "children": [
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_AM_HART",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      },
+      {
+        "to": "U_MILBERTSHOFEN",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "U_MILBERTSHOFEN",
+    "name": "Milbertshofen",
+    "lat": 48.176,
+    "lon": 11.565,
+    "children": [
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_FRANKFURTER_RING",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_SCHEIDPLATZ_U2",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      }
+    ]
+  },
+  {
+    "id": "S_ROSENHEIMER_PLATZ",
+    "name": "Rosenheimer Platz",
+    "lat": 48.1308,
+    "lon": 11.594,
+    "children": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S6",
+      "S7",
+      "S8"
+    ],
+    "neighbors": [
+      {
+        "to": "S_ISARTOR",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "S_OSTBAHNHOF",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "S_LEUCHTENBERGRING",
+    "name": "Leuchtenbergring",
+    "lat": 48.127,
+    "lon": 11.615,
+    "children": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S6",
+      "S7",
+      "S8"
+    ],
+    "neighbors": [
+      {
+        "to": "S_OSTBAHNHOF",
+        "distance": 1.1,
+        "time": 3,
+        "price_estimate": 1.5
+      },
+      {
+        "to": "S_BERGWEG",
+        "distance": 1.2,
+        "time": 3,
+        "price_estimate": 1.6
+      }
+    ]
+  },
+  {
+    "id": "S_BERGWEG",
+    "name": "Bergweg",
+    "lat": 48.118,
+    "lon": 11.627,
+    "children": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S6",
+      "S7",
+      "S8"
+    ],
+    "neighbors": [
+      {
+        "to": "S_LEUCHTENBERGRING",
+        "distance": 1.2,
+        "time": 3,
+        "price_estimate": 1.6
+      },
+      {
+        "to": "S_TRUDERING",
+        "distance": 1.0,
+        "time": 3,
+        "price_estimate": 1.4
+      }
+    ]
+  },
+  {
+    "id": "S_TRUDERING",
+    "name": "Trudering (S-Bahn)",
+    "lat": 48.12485,
+    "lon": 11.63926,
+    "children": [
+      "S4",
+      "S6"
+    ],
+    "neighbors": [
+      {
+        "to": "S_BERGWEG",
+        "distance": 1.0,
+        "time": 3,
+        "price_estimate": 1.4
+      },
+      {
+        "to": "S_GRONSDORF",
+        "distance": 1.8,
+        "time": 4,
+        "price_estimate": 2.0
+      }
+    ]
+  },
+  {
+    "id": "S_GRONSDORF",
+    "name": "Gronsdorf",
+    "lat": 48.128,
+    "lon": 11.674,
+    "children": [
+      "S2",
+      "S4",
+      "S6"
+    ],
+    "neighbors": [
+      {
+        "to": "S_TRUDERING",
+        "distance": 1.8,
+        "time": 4,
+        "price_estimate": 2.0
+      },
+      {
+        "to": "S_HAAR",
+        "distance": 1.5,
+        "time": 3,
+        "price_estimate": 1.8
+      }
+    ]
+  },
+  {
+    "id": "S_HAAR",
+    "name": "Haar",
+    "lat": 48.108,
+    "lon": 11.728,
+    "children": [
+      "S2",
+      "S4",
+      "S6"
+    ],
+    "neighbors": [
+      {
+        "to": "S_GRONSDORF",
+        "distance": 1.5,
+        "time": 3,
+        "price_estimate": 1.8
+      },
+      {
+        "to": "S_VATERSTETTEN",
+        "distance": 2.0,
+        "time": 4,
+        "price_estimate": 2.2
+      }
+    ]
+  },
+  {
+    "id": "S_VATERSTETTEN",
+    "name": "Vaterstetten",
+    "lat": 48.104,
+    "lon": 11.768,
+    "children": [
+      "S2",
+      "S4",
+      "S6"
+    ],
+    "neighbors": [
+      {
+        "to": "S_HAAR",
+        "distance": 2.0,
+        "time": 4,
+        "price_estimate": 2.2
+      },
+      {
+        "to": "S_BALDHAM",
+        "distance": 1.8,
+        "time": 4,
+        "price_estimate": 2.0
+      }
+    ]
+  },
+  {
+    "id": "S_BALDHAM",
+    "name": "Baldham",
+    "lat": 48.103,
+    "lon": 11.786,
+    "children": [
+      "S2",
+      "S4",
+      "S6"
+    ],
+    "neighbors": [
+      {
+        "to": "S_VATERSTETTEN",
+        "distance": 1.8,
+        "time": 4,
+        "price_estimate": 2.0
+      },
+      {
+        "to": "S_ZORNEDING",
+        "distance": 2.2,
+        "time": 5,
+        "price_estimate": 2.5
+      }
+    ]
+  },
+  {
+    "id": "S_ZORNEDING",
+    "name": "Zorneding",
+    "lat": 48.088,
+    "lon": 11.825,
+    "children": [
+      "S2",
+      "S4",
+      "S6"
+    ],
+    "neighbors": [
+      {
+        "to": "S_BALDHAM",
+        "distance": 2.2,
+        "time": 5,
+        "price_estimate": 2.5
+      },
+      {
+        "to": "S_EBERSBERG",
+        "distance": 4.0,
+        "time": 8,
+        "price_estimate": 3.8
+      }
+    ]
+  },
+  {
+    "id": "S_EBERSBERG",
+    "name": "Ebersberg",
+    "lat": 48.076,
+    "lon": 11.967,
+    "children": [
+      "S2",
+      "S4",
+      "S6"
+    ],
+    "neighbors": [
+      {
+        "to": "S_ZORNEDING",
+        "distance": 4.0,
+        "time": 8,
+        "price_estimate": 3.8
+      }
+    ]
+  },
+  {
+    "id": "S_GRUENWALD",
+    "name": "Grünwald",
+    "lat": 48.092,
+    "lon": 11.523,
+    "children": [
+      "S7"
+    ],
+    "neighbors": [
+      {
+        "to": "S_HOLLRIEGELKREUTH",
+        "distance": 1.5,
+        "time": 4,
+        "price_estimate": 1.9
+      },
+      {
+        "to": "S_HARRAS",
+        "distance": 2.9,
+        "time": 4,
+        "price_estimate": 2.8
+      }
+    ]
+  },
+  {
+    "id": "S_HOLLRIEGELKREUTH",
+    "name": "Hollriegelskreuth",
+    "lat": 48.08,
+    "lon": 11.515,
+    "children": [
+      "S7"
+    ],
+    "neighbors": [
+      {
+        "to": "S_GRUENWALD",
+        "distance": 1.5,
+        "time": 4,
+        "price_estimate": 1.9
+      },
+      {
+        "to": "S_PULLACH",
+        "distance": 1.6,
+        "time": 4,
+        "price_estimate": 2.0
+      }
+    ]
+  },
+  {
+    "id": "S_PULLACH",
+    "name": "Pullach",
+    "lat": 48.064,
+    "lon": 11.508,
+    "children": [
+      "S7"
+    ],
+    "neighbors": [
+      {
+        "to": "S_HOLLRIEGELKREUTH",
+        "distance": 1.6,
+        "time": 4,
+        "price_estimate": 2.0
+      },
+      {
+        "to": "S_HOELLRIEGEL",
+        "distance": 1.2,
+        "time": 3,
+        "price_estimate": 1.6
+      }
+    ]
+  },
+  {
+    "id": "S_HOELLRIEGEL",
+    "name": "Höllriegelskreuth",
+    "lat": 48.053,
+    "lon": 11.502,
+    "children": [
+      "S7"
+    ],
+    "neighbors": [
+      {
+        "to": "S_PULLACH",
+        "distance": 1.2,
+        "time": 3,
+        "price_estimate": 1.6
+      },
+      {
+        "to": "S_BUCHHOF",
+        "distance": 1.4,
+        "time": 4,
+        "price_estimate": 1.8
+      }
+    ]
+  },
+  {
+    "id": "S_BUCHHOF",
+    "name": "Buchhof",
+    "lat": 48.041,
+    "lon": 11.496,
+    "children": [
+      "S7"
+    ],
+    "neighbors": [
+      {
+        "to": "S_HOELLRIEGEL",
+        "distance": 1.4,
+        "time": 4,
+        "price_estimate": 1.8
+      },
+      {
+        "to": "S_WOLFRATSHAUSEN",
+        "distance": 2.0,
+        "time": 5,
+        "price_estimate": 2.4
+      }
+    ]
+  },
+  {
+    "id": "S_WOLFRATSHAUSEN",
+    "name": "Wolfratshausen",
+    "lat": 47.913,
+    "lon": 11.425,
+    "children": [
+      "S7"
+    ],
+    "neighbors": [
+      {
+        "to": "S_BUCHHOF",
+        "distance": 2.0,
+        "time": 5,
+        "price_estimate": 2.4
+      }
+    ]
+  },
+  {
+    "id": "S_DAGLFING",
+    "name": "Daglfing",
+    "lat": 48.145,
+    "lon": 11.632,
+    "children": [
+      "S4",
+      "S6"
+    ],
+    "neighbors": [
+      {
+        "to": "S_ENGLSCHALKING",
+        "distance": 1.7,
+        "time": 4,
+        "price_estimate": 2.1
+      }
+    ]
+  },
+  {
+    "id": "S_ENGLSCHALKING",
+    "name": "Englschalking",
+    "lat": 48.153,
+    "lon": 11.642,
+    "children": [
+      "S4",
+      "S6"
+    ],
+    "neighbors": [
+      {
+        "to": "S_DAGLFING",
+        "distance": 1.7,
+        "time": 4,
+        "price_estimate": 2.1
+      },
+      {
+        "to": "S_JOHANNESKIRCHEN",
+        "distance": 1.5,
+        "time": 4,
+        "price_estimate": 1.9
+      }
+    ]
+  },
+  {
+    "id": "S_JOHANNESKIRCHEN",
+    "name": "Johanneskirchen",
+    "lat": 48.162,
+    "lon": 11.654,
+    "children": [
+      "S4",
+      "S6"
+    ],
+    "neighbors": [
+      {
+        "to": "S_ENGLSCHALKING",
+        "distance": 1.5,
+        "time": 4,
+        "price_estimate": 1.9
+      },
+      {
+        "to": "S_UNTERFOEHRING",
+        "distance": 1.6,
+        "time": 4,
+        "price_estimate": 2.0
+      }
+    ]
+  },
+  {
+    "id": "S_UNTERFOEHRING",
+    "name": "Unterföhring",
+    "lat": 48.175,
+    "lon": 11.665,
+    "children": [
+      "S4",
+      "S6"
+    ],
+    "neighbors": [
+      {
+        "to": "S_JOHANNESKIRCHEN",
+        "distance": 1.6,
+        "time": 4,
+        "price_estimate": 2.0
+      },
+      {
+        "to": "S_ISMANING",
+        "distance": 1.8,
+        "time": 4,
+        "price_estimate": 2.2
+      }
+    ]
+  },
+  {
+    "id": "S_ISMANING",
+    "name": "Ismaning",
+    "lat": 48.191,
+    "lon": 11.681,
+    "children": [
+      "S4",
+      "S6"
+    ],
+    "neighbors": [
+      {
+        "to": "S_UNTERFOEHRING",
+        "distance": 1.8,
+        "time": 4,
+        "price_estimate": 2.2
+      },
+      {
+        "to": "S_HALLBERGMOOS",
+        "distance": 1.7,
+        "time": 4,
+        "price_estimate": 2.1
+      }
+    ]
+  },
+  {
+    "id": "S_HALLBERGMOOS",
+    "name": "Hallbergmoos",
+    "lat": 48.207,
+    "lon": 11.696,
+    "children": [
+      "S4",
+      "S6"
+    ],
+    "neighbors": [
+      {
+        "to": "S_ISMANING",
+        "distance": 1.7,
+        "time": 4,
+        "price_estimate": 2.1
+      }
+    ]
+  },
+  {
+    "id": "S_FLUGHAFEN_BESUCHERPARK",
+    "name": "Flughafen Besucherpark",
+    "lat": 48.347,
+    "lon": 11.788,
+    "children": [
+      "S1",
+      "S8"
+    ],
+    "neighbors": [
+      {
+        "to": "S_FLUGHAFEN_MUENCHEN",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "S_NEUFAHRN_BEI_FREISING",
+        "distance": 4.2,
+        "time": 6,
+        "price_estimate": 3.5
+      }
+    ]
+  },
+  {
+    "id": "S_FLUGHAFEN_MUENCHEN",
+    "name": "Flughafen München",
+    "lat": 48.353,
+    "lon": 11.786,
+    "children": [
+      "S1",
+      "S8"
+    ],
+    "neighbors": [
+      {
+        "to": "S_FLUGHAFEN_BESUCHERPARK",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "S_FREISING",
+    "name": "Freising",
+    "lat": 48.401,
+    "lon": 11.747,
+    "children": [
+      "S1"
+    ],
+    "neighbors": [
+      {
+        "to": "S_FLUGHAFEN_BESUCHERPARK",
+        "distance": 6.5,
+        "time": 10,
+        "price_estimate": 4.5
+      }
+    ]
+  },
+  {
+    "id": "S_PETERSHAUSEN",
+    "name": "Petershausen",
+    "lat": 48.415,
+    "lon": 11.468,
+    "children": [
+      "S2"
+    ],
+    "neighbors": [
+      {
+        "to": "S_VIERKIRCHEN_ESTERHOFEN",
+        "distance": 4.5,
+        "time": 5,
+        "price_estimate": 3.2
+      }
+    ]
+  },
+  {
+    "id": "S_VIERKIRCHEN_ESTERHOFEN",
+    "name": "Vierkirchen-Esterhofen",
+    "lat": 48.394,
+    "lon": 11.461,
+    "children": [
+      "S2"
+    ],
+    "neighbors": [
+      {
+        "to": "S_PETERSHAUSEN",
+        "distance": 4.5,
+        "time": 5,
+        "price_estimate": 3.2
+      },
+      {
+        "to": "S_ROEHRMOOS",
+        "distance": 3.8,
+        "time": 4,
+        "price_estimate": 2.8
+      }
+    ]
+  },
+  {
+    "id": "S_ROEHRMOOS",
+    "name": "Röhrmoos",
+    "lat": 48.359,
+    "lon": 11.459,
+    "children": [
+      "S2"
+    ],
+    "neighbors": [
+      {
+        "to": "S_VIERKIRCHEN_ESTERHOFEN",
+        "distance": 3.8,
+        "time": 4,
+        "price_estimate": 2.8
+      },
+      {
+        "to": "S_HEBERTSHAUSEN",
+        "distance": 4.2,
+        "time": 5,
+        "price_estimate": 3.0
+      }
+    ]
+  },
+  {
+    "id": "S_HEBERTSHAUSEN",
+    "name": "Hebertshausen",
+    "lat": 48.311,
+    "lon": 11.461,
+    "children": [
+      "S2"
+    ],
+    "neighbors": [
+      {
+        "to": "S_ROEHRMOOS",
+        "distance": 4.2,
+        "time": 5,
+        "price_estimate": 3.0
+      },
+      {
+        "to": "S_DACHAU",
+        "distance": 3.5,
+        "time": 4,
+        "price_estimate": 2.6
+      }
+    ]
+  },
+  {
+    "id": "S_DACHAU",
+    "name": "Dachau",
+    "lat": 48.259,
+    "lon": 11.436,
+    "children": [
+      "S2"
+    ],
+    "neighbors": [
+      {
+        "to": "S_KARLSFELD",
+        "distance": 2.5,
+        "time": 5,
+        "price_estimate": 2.8
+      },
+      {
+        "to": "S_HEBERTSHAUSEN",
+        "distance": 3.5,
+        "time": 4,
+        "price_estimate": 2.6
+      }
+    ]
+  },
+  {
+    "id": "S_KARLSFELD",
+    "name": "Karlsfeld",
+    "lat": 48.227,
+    "lon": 11.471,
+    "children": [
+      "S2"
+    ],
+    "neighbors": [
+      {
+        "to": "S_DACHAU",
+        "distance": 2.5,
+        "time": 5,
+        "price_estimate": 2.8
+      },
+      {
+        "to": "S_ALLACH",
+        "distance": 2.0,
+        "time": 4,
+        "price_estimate": 2.2
+      }
+    ]
+  },
+  {
+    "id": "S_ALLACH",
+    "name": "Allach",
+    "lat": 48.191,
+    "lon": 11.464,
+    "children": [
+      "S2"
+    ],
+    "neighbors": [
+      {
+        "to": "S_KARLSFELD",
+        "distance": 2.0,
+        "time": 4,
+        "price_estimate": 2.2
+      },
+      {
+        "to": "S_UNTERMENZING",
+        "distance": 1.8,
+        "time": 4,
+        "price_estimate": 2.1
+      }
+    ]
+  },
+  {
+    "id": "S_UNTERMENZING",
+    "name": "Untermenzing",
+    "lat": 48.173,
+    "lon": 11.453,
+    "children": [
+      "S2"
+    ],
+    "neighbors": [
+      {
+        "to": "S_ALLACH",
+        "distance": 1.8,
+        "time": 4,
+        "price_estimate": 2.1
+      },
+      {
+        "to": "S_OBERMENZING",
+        "distance": 1.5,
+        "time": 3,
+        "price_estimate": 1.8
+      }
+    ]
+  },
+  {
+    "id": "S_OBERMENZING",
+    "name": "Obermenzing",
+    "lat": 48.16,
+    "lon": 11.442,
+    "children": [
+      "S2"
+    ],
+    "neighbors": [
+      {
+        "to": "S_UNTERMENZING",
+        "distance": 1.5,
+        "time": 3,
+        "price_estimate": 1.8
+      },
+      {
+        "to": "S_LAIM",
+        "distance": 1.6,
+        "time": 4,
+        "price_estimate": 2.0
+      }
+    ]
+  },
+  {
+    "id": "S_LAIM",
+    "name": "Laim (S-Bahn)",
+    "lat": 48.142,
+    "lon": 11.504,
+    "children": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S6",
+      "S8"
+    ],
+    "neighbors": [
+      {
+        "to": "S_OBERMENZING",
+        "distance": 1.6,
+        "time": 4,
+        "price_estimate": 2.0
+      },
+      {
+        "to": "S_MOOSACH_SBAHN",
+        "distance": 2.5,
+        "time": 5,
+        "price_estimate": 2.4
+      },
+      {
+        "to": "S_HAUPTBAHNHOF",
+        "distance": 2.5,
+        "time": 5,
+        "price_estimate": 2.8
+      }
+    ]
+  },
+  {
+    "id": "S_PASING",
+    "name": "Pasing",
+    "lat": 48.1493,
+    "lon": 11.461,
+    "children": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S6",
+      "S8"
+    ],
+    "neighbors": [
+      {
+        "to": "S_LAIM",
+        "distance": 2.2,
+        "time": 4,
+        "price_estimate": 2.6
+      },
+      {
+        "to": "S_LOCHHAM",
+        "distance": 2.0,
+        "time": 4,
+        "price_estimate": 2.4
+      },
+      {
+        "to": "S_OBERMENZING",
+        "distance": 2.5,
+        "time": 5,
+        "price_estimate": 2.8
+      }
+    ]
+  },
+  {
+    "id": "S_LOCHHAM",
+    "name": "Lochham",
+    "lat": 48.136,
+    "lon": 11.44,
+    "children": [
+      "S3"
+    ],
+    "neighbors": [
+      {
+        "to": "S_PASING",
+        "distance": 2.0,
+        "time": 4,
+        "price_estimate": 2.4
+      },
+      {
+        "to": "S_GRÄFELFING",
+        "distance": 1.8,
+        "time": 4,
+        "price_estimate": 2.2
+      }
+    ]
+  },
+  {
+    "id": "S_GRÄFELFING",
+    "name": "Gräfelfing",
+    "lat": 48.122,
+    "lon": 11.428,
+    "children": [
+      "S3"
+    ],
+    "neighbors": [
+      {
+        "to": "S_LOCHHAM",
+        "distance": 1.8,
+        "time": 4,
+        "price_estimate": 2.2
+      },
+      {
+        "to": "S_PLANEGG",
+        "distance": 1.9,
+        "time": 4,
+        "price_estimate": 2.3
+      }
+    ]
+  },
+  {
+    "id": "S_PLANEGG",
+    "name": "Planegg",
+    "lat": 48.104,
+    "lon": 11.416,
+    "children": [
+      "S3"
+    ],
+    "neighbors": [
+      {
+        "to": "S_GRÄFELFING",
+        "distance": 1.9,
+        "time": 4,
+        "price_estimate": 2.3
+      },
+      {
+        "to": "S_GAUTING",
+        "distance": 2.0,
+        "time": 5,
+        "price_estimate": 2.4
+      }
+    ]
+  },
+  {
+    "id": "S_GAUTING",
+    "name": "Gauting",
+    "lat": 48.069,
+    "lon": 11.376,
+    "children": [
+      "S3",
+      "S6"
+    ],
+    "neighbors": [
+      {
+        "to": "S_PLANEGG",
+        "distance": 2.0,
+        "time": 5,
+        "price_estimate": 2.4
+      },
+      {
+        "to": "S_STOCKDORF",
+        "distance": 2.2,
+        "time": 5,
+        "price_estimate": 2.6
+      },
+      {
+        "to": "S_STARNBERG",
+        "distance": 6.0,
+        "time": 8,
+        "price_estimate": 3.8
+      }
+    ]
+  },
+  {
+    "id": "S_STOCKDORF",
+    "name": "Stockdorf",
+    "lat": 48.074,
+    "lon": 11.359,
+    "children": [
+      "S3",
+      "S6"
+    ],
+    "neighbors": [
+      {
+        "to": "S_GAUTING",
+        "distance": 2.2,
+        "time": 5,
+        "price_estimate": 2.6
+      },
+      {
+        "to": "S_WEßLING",
+        "distance": 2.3,
+        "time": 5,
+        "price_estimate": 2.7
+      }
+    ]
+  },
+  {
+    "id": "S_WEßLING",
+    "name": "Weßling",
+    "lat": 48.079,
+    "lon": 11.258,
+    "children": [
+      "S3",
+      "S6"
+    ],
+    "neighbors": [
+      {
+        "to": "S_STOCKDORF",
+        "distance": 2.3,
+        "time": 5,
+        "price_estimate": 2.7
+      },
+      {
+        "to": "S_HERRNSCHING",
+        "distance": 3.0,
+        "time": 5,
+        "price_estimate": 2.8
+      }
+    ]
+  },
+  {
+    "id": "S_HERRNSCHING",
+    "name": "Herrsching",
+    "lat": 48.002,
+    "lon": 11.187,
+    "children": [
+      "S3",
+      "S6",
+      "S8"
+    ],
+    "neighbors": [
+      {
+        "to": "S_WEßLING",
+        "distance": 3.0,
+        "time": 5,
+        "price_estimate": 2.8
+      }
+    ]
+  },
+  {
+    "id": "S_ERDING",
+    "name": "Erding",
+    "lat": 48.307,
+    "lon": 11.907,
+    "children": [
+      "S2"
+    ],
+    "neighbors": [
+      {
+        "to": "S_POING",
+        "distance": 8.0,
+        "time": 10,
+        "price_estimate": 4.5
+      }
+    ]
+  },
+  {
+    "id": "S_MARKT_SCHWABEN",
+    "name": "Markt Schwaben",
+    "lat": 48.19,
+    "lon": 11.865,
+    "children": [
+      "S2",
+      "S4",
+      "S6"
+    ],
+    "neighbors": [
+      {
+        "to": "S_EBERSBERG",
+        "distance": 8.0,
+        "time": 12,
+        "price_estimate": 5.5
+      },
+      {
+        "to": "S_POING",
+        "distance": 4.5,
+        "time": 6,
+        "price_estimate": 3.2
+      }
+    ]
+  },
+  {
+    "id": "S_POING",
+    "name": "Poing",
+    "lat": 48.171,
+    "lon": 11.819,
+    "children": [
+      "S2",
+      "S4",
+      "S6"
+    ],
+    "neighbors": [
+      {
+        "to": "S_MARKT_SCHWABEN",
+        "distance": 4.5,
+        "time": 6,
+        "price_estimate": 3.2
+      },
+      {
+        "to": "S_ERDING",
+        "distance": 8.0,
+        "time": 10,
+        "price_estimate": 4.5
+      }
+    ]
+  },
+  {
+    "id": "S_OTTOBRUNN",
+    "name": "Ottobrunn",
+    "lat": 48.068,
+    "lon": 11.663,
+    "children": [
+      "S5",
+      "S7"
+    ],
+    "neighbors": [
+      {
+        "to": "S_KREUZSTRASSE",
+        "distance": 3.5,
+        "time": 5,
+        "price_estimate": 2.8
+      },
+      {
+        "to": "S_HOEBRUGG",
+        "distance": 3.5,
+        "time": 5,
+        "price_estimate": 2.8
+      },
+      {
+        "to": "S_GIESING",
+        "distance": 8.0,
+        "time": 10,
+        "price_estimate": 5.5
+      }
+    ]
+  },
+  {
+    "id": "S_HOEBRUGG",
+    "name": "Höhenkirchen-Siegertsbrunn",
+    "lat": 48.031,
+    "lon": 11.721,
+    "children": [
+      "S5"
+    ],
+    "neighbors": [
+      {
+        "to": "S_DEISENHOFEN",
+        "distance": 5.0,
+        "time": 7,
+        "price_estimate": 3.5
+      },
+      {
+        "to": "S_OTTOBRUNN",
+        "distance": 3.5,
+        "time": 5,
+        "price_estimate": 2.8
+      }
+    ]
+  },
+  {
+    "id": "S_DEISENHOFEN",
+    "name": "Deisenhofen",
+    "lat": 48.025,
+    "lon": 11.596,
+    "children": [
+      "S3",
+      "S5"
+    ],
+    "neighbors": [
+      {
+        "to": "S_KREUZSTRASSE",
+        "distance": 4.0,
+        "time": 5,
+        "price_estimate": 3.0
+      },
+      {
+        "to": "S_HOLZKIRCHEN",
+        "distance": 8.5,
+        "time": 11,
+        "price_estimate": 4.8
+      },
+      {
+        "to": "S_HOEBRUGG",
+        "distance": 5.0,
+        "time": 7,
+        "price_estimate": 3.5
+      },
+      {
+        "to": "S_GIESING",
+        "distance": 8.9,
+        "time": 11,
+        "price_estimate": 6.0
+      }
+    ]
+  },
+  {
+    "id": "S_FUERSTENFELDBRUCK",
+    "name": "Fürstenfeldbruck",
+    "lat": 48.181,
+    "lon": 11.254,
+    "children": [
+      "S4"
+    ],
+    "neighbors": [
+      {
+        "to": "S_MAISACH",
+        "distance": 5.0,
+        "time": 7,
+        "price_estimate": 3.5
+      },
+      {
+        "to": "S_GERMERING",
+        "distance": 5.5,
+        "time": 7,
+        "price_estimate": 3.8
+      }
+    ]
+  },
+  {
+    "id": "S_GERMERING",
+    "name": "Germering",
+    "lat": 48.133,
+    "lon": 11.369,
+    "children": [
+      "S4",
+      "S8"
+    ],
+    "neighbors": [
+      {
+        "to": "S_FUERSTENFELDBRUCK",
+        "distance": 5.5,
+        "time": 7,
+        "price_estimate": 3.8
+      }
+    ]
+  },
+  {
+    "id": "S_GILCHING",
+    "name": "Gilching-Argelsried",
+    "lat": 48.111,
+    "lon": 11.365,
+    "children": [
+      "S4",
+      "S8"
+    ],
+    "neighbors": []
+  },
+  {
+    "id": "S_STARNBERG",
+    "name": "Starnberg",
+    "lat": 48.001,
+    "lon": 11.348,
+    "children": [
+      "S6"
+    ],
+    "neighbors": [
+      {
+        "to": "S_TUTZING",
+        "distance": 8.0,
+        "time": 10,
+        "price_estimate": 4.5
+      },
+      {
+        "to": "S_GAUTING",
+        "distance": 6.0,
+        "time": 8,
+        "price_estimate": 3.8
+      }
+    ]
+  },
+  {
+    "id": "S_TUTZING",
+    "name": "Tutzing",
+    "lat": 47.907,
+    "lon": 11.283,
+    "children": [
+      "S6"
+    ],
+    "neighbors": [
+      {
+        "to": "S_STARNBERG",
+        "distance": 8.0,
+        "time": 10,
+        "price_estimate": 4.5
+      }
+    ]
+  },
+  {
+    "id": "S_HOLZKIRCHEN",
+    "name": "Holzkirchen",
+    "lat": 47.881,
+    "lon": 11.706,
+    "children": [
+      "S3",
+      "S5"
+    ],
+    "neighbors": [
+      {
+        "to": "S_DEISENHOFEN",
+        "distance": 8.5,
+        "time": 11,
+        "price_estimate": 4.8
+      }
+    ]
+  },
+  {
+    "id": "S_KREUZSTRASSE",
+    "name": "Kreuzstraße",
+    "lat": 47.998,
+    "lon": 11.746,
+    "children": [
+      "S5"
+    ],
+    "neighbors": [
+      {
+        "to": "S_DEISENHOFEN",
+        "distance": 4.0,
+        "time": 5,
+        "price_estimate": 3.0
+      },
+      {
+        "to": "S_OTTOBRUNN",
+        "distance": 3.5,
+        "time": 5,
+        "price_estimate": 2.8
+      }
+    ]
+  },
+  {
+    "id": "S_MAISACH",
+    "name": "Maisach",
+    "lat": 48.213,
+    "lon": 11.261,
+    "children": [
+      "S3",
+      "S4"
+    ],
+    "neighbors": [
+      {
+        "to": "S_GELTENDORF",
+        "distance": 10.0,
+        "time": 13,
+        "price_estimate": 5.5
+      },
+      {
+        "to": "S_FUERSTENFELDBRUCK",
+        "distance": 5.0,
+        "time": 7,
+        "price_estimate": 3.5
+      }
+    ]
+  },
+  {
+    "id": "S_GELTENDORF",
+    "name": "Geltendorf",
+    "lat": 48.123,
+    "lon": 11.036,
+    "children": [
+      "S4",
+      "S8"
+    ],
+    "neighbors": [
+      {
+        "to": "S_MAISACH",
+        "distance": 10.0,
+        "time": 13,
+        "price_estimate": 5.5
+      }
+    ]
+  },
+  {
+    "id": "S_NEUFAHRN_BEI_FREISING",
+    "name": "Neufahrn (bei Freising)",
+    "lat": 48.314,
+    "lon": 11.662,
+    "children": [
+      "S1"
+    ],
+    "neighbors": [
+      {
+        "to": "S_FLUGHAFEN_BESUCHERPARK",
+        "distance": 4.2,
+        "time": 6,
+        "price_estimate": 3.5
+      },
+      {
+        "to": "S_FELDMOCHING",
+        "distance": 14.3,
+        "time": 15,
+        "price_estimate": 8.5
+      }
+    ]
+  },
+  {
+    "id": "S_MOOSACH_SBAHN",
+    "name": "Moosach (S-Bahn)",
+    "lat": 48.1857,
+    "lon": 11.515,
+    "children": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S6",
+      "S8"
+    ],
+    "neighbors": [
+      {
+        "to": "S_LAIM",
+        "distance": 2.5,
+        "time": 5,
+        "price_estimate": 2.4
+      },
+      {
+        "to": "S_FELDMOCHING",
+        "distance": 3.6,
+        "time": 5,
+        "price_estimate": 3.0
+      },
+      {
+        "to": "U_MOOSACHER_ST_MARTINS_PLATZ",
+        "distance": 0,
+        "time": 5,
+        "price_estimate": 0
+      }
+    ]
+  },
+  {
+    "id": "S_MARIENPLATZ",
+    "name": "Marienplatz",
+    "lat": 48.1377,
+    "lon": 11.5755,
+    "children": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S6",
+      "S7",
+      "S8"
+    ],
+    "neighbors": [
+      {
+        "to": "S_ISARTOR",
+        "distance": 0.6,
+        "time": 2,
+        "price_estimate": 1.1
+      },
+      {
+        "to": "S_KARLSPLATZ",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "U_MARIENPLATZ",
+    "name": "Marienplatz",
+    "lat": 48.137707797341,
+    "lon": 11.5757,
+    "children": [
+      "U3",
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_ODEONSPLATZ_U36",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_SENDLINGER_TOR_U36",
+        "distance": 0.9,
+        "time": 3,
+        "price_estimate": 1.4
+      }
+    ]
+  },
+  {
+    "id": "S_KARLSPLATZ",
+    "name": "Karlsplatz (Stachus)",
+    "lat": 48.1398,
+    "lon": 11.5656,
+    "children": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S6",
+      "S7",
+      "S8"
+    ],
+    "neighbors": [
+      {
+        "to": "S_HAUPTBAHNHOF",
+        "distance": 0.6,
+        "time": 2,
+        "price_estimate": 1.1
+      },
+      {
+        "to": "S_MARIENPLATZ",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "U_KARLSPLATZ",
+    "name": "Karlsplatz (Stachus)",
+    "lat": 48.1393,
+    "lon": 11.5653,
+    "children": [
+      "U4",
+      "U5"
+    ],
+    "neighbors": [
+      {
+        "to": "U_HAUPTBAHNHOF_U45",
+        "distance": 0.6,
+        "time": 2,
+        "price_estimate": 1.1
+      }
+    ]
+  },
+  {
+    "id": "S_HAUPTBAHNHOF",
+    "name": "Hauptbahnhof",
+    "lat": 48.1405,
+    "lon": 11.5586,
+    "children": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S6",
+      "S7",
+      "S8"
+    ],
+    "neighbors": [
+      {
+        "to": "S_LAIM",
+        "distance": 2.5,
+        "time": 5,
+        "price_estimate": 2.8
+      },
+      {
+        "to": "S_KARLSPLATZ",
+        "distance": 0.6,
+        "time": 2,
+        "price_estimate": 1.1
+      },
+      {
+        "to": "S_HARRAS",
+        "distance": 3.1,
+        "time": 5,
+        "price_estimate": 3.0
+      }
+    ]
+  },
+  {
+    "id": "U_HAUPTBAHNHOF_U12",
+    "name": "Hauptbahnhof",
+    "lat": 48.140507797341,
+    "lon": 11.5583,
+    "children": [
+      "U1",
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_STIGLMAIERPLATZ",
+        "distance": 1.0,
+        "time": 3,
+        "price_estimate": 1.4
+      },
+      {
+        "to": "U_KOENIGSPLATZ",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "U_HAUPTBAHNHOF_U45",
+    "name": "Hauptbahnhof",
+    "lat": 48.14,
+    "lon": 11.5589,
+    "children": [
+      "U4",
+      "U5"
+    ],
+    "neighbors": [
+      {
+        "to": "U_KARLSPLATZ",
+        "distance": 0.6,
+        "time": 2,
+        "price_estimate": 1.1
+      },
+      {
+        "to": "U_THERESIENWIESE",
+        "distance": 1.2,
+        "time": 3,
+        "price_estimate": 1.6
+      }
+    ]
+  },
+  {
+    "id": "S_HARRAS",
+    "name": "Harras",
+    "lat": 48.1143,
+    "lon": 11.544,
+    "children": [
+      "S7"
+    ],
+    "neighbors": [
+      {
+        "to": "S_GRUENWALD",
+        "distance": 2.9,
+        "time": 4,
+        "price_estimate": 2.8
+      },
+      {
+        "to": "S_HAUPTBAHNHOF",
+        "distance": 3.1,
+        "time": 5,
+        "price_estimate": 3.0
+      }
+    ]
+  },
+  {
+    "id": "U_HARRAS_NEW",
+    "name": "Harras",
+    "lat": 48.114307797341,
+    "lon": 11.5437,
+    "children": [
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_IMPLERSTRASSE",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_PARTNACHPLATZ",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      }
+    ]
+  },
+  {
+    "id": "S_GIESING",
+    "name": "Giesing",
+    "lat": 48.1036,
+    "lon": 11.5698,
+    "children": [
+      "S3",
+      "S7"
+    ],
+    "neighbors": [
+      {
+        "to": "S_OTTOBRUNN",
+        "distance": 8.0,
+        "time": 10,
+        "price_estimate": 5.5
+      },
+      {
+        "to": "S_OSTBAHNHOF",
+        "distance": 3.7,
+        "time": 5,
+        "price_estimate": 3.0
+      },
+      {
+        "to": "S_DEISENHOFEN",
+        "distance": 8.9,
+        "time": 11,
+        "price_estimate": 6.0
+      }
+    ]
+  },
+  {
+    "id": "U_GIESING_NEW",
+    "name": "Giesing",
+    "lat": 48.103607797341,
+    "lon": 11.5695,
+    "children": [
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_UNTERSBERGSTRASSE",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_KARL_PREIS_PLATZ",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      }
+    ]
+  },
+  {
+    "id": "U_INNSBRUCKER_RING_U2",
+    "name": "Innsbrucker Ring",
+    "lat": 48.114,
+    "lon": 11.609,
+    "children": [
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_KARL_PREIS_PLATZ",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_JOSEFSBURG",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      }
+    ]
+  },
+  {
+    "id": "U_INNSBRUCKER_RING_U5",
+    "name": "Innsbrucker Ring",
+    "lat": 48.1145,
+    "lon": 11.6093,
+    "children": [
+      "U5"
+    ],
+    "neighbors": [
+      {
+        "to": "S_INNSBRUCKER_RING_U5",
+        "distance": 0,
+        "time": 5,
+        "price_estimate": 0
+      },
+      {
+        "to": "U_MICHAELIBAD",
+        "distance": 1.1,
+        "time": 3,
+        "price_estimate": 1.5
+      },
+      {
+        "to": "U_OSTBAHNHOF",
+        "distance": 1.6,
+        "time": 3,
+        "price_estimate": 1.5
+      }
+    ]
+  },
+  {
+    "id": "S_INNSBRUCKER_RING_U5",
+    "name": "Innsbrucker Ring",
+    "lat": 48.114007797341,
+    "lon": 11.6093,
+    "children": [
+      "S5"
+    ],
+    "neighbors": [
+      {
+        "to": "U_INNSBRUCKER_RING_U5",
+        "distance": 0,
+        "time": 5,
+        "price_estimate": 0
+      }
+    ]
+  },
+  {
+    "id": "S_FELDMOCHING",
+    "name": "Feldmoching",
+    "lat": 48.2141,
+    "lon": 11.5408,
+    "children": [
+      "S1"
+    ],
+    "neighbors": [
+      {
+        "to": "S_MOOSACH_SBAHN",
+        "distance": 3.6,
+        "time": 5,
+        "price_estimate": 3.0
+      },
+      {
+        "to": "S_NEUFAHRN_BEI_FREISING",
+        "distance": 14.3,
+        "time": 15,
+        "price_estimate": 8.5
+      }
+    ]
+  },
+  {
+    "id": "U_FELDMOCHING_NEW",
+    "name": "Feldmoching",
+    "lat": 48.214107797341,
+    "lon": 11.5412,
+    "children": [
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_HASENBERGL",
+        "distance": 1.0,
+        "time": 3,
+        "price_estimate": 1.4
+      }
+    ]
+  },
+  {
+    "id": "U_ODEONSPLATZ_U36",
+    "name": "Odeonsplatz",
+    "lat": 48.1424,
+    "lon": 11.5778,
+    "children": [
+      "U3",
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_MARIENPLATZ",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.3
+      },
+      {
+        "to": "U_UNIVERSITAET",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.4
+      }
+    ]
+  },
+  {
+    "id": "U_ODEONSPLATZ_U45",
+    "name": "Odeonsplatz",
+    "lat": 48.142407797341,
+    "lon": 11.5776,
+    "children": [
+      "U4",
+      "U5"
+    ],
+    "neighbors": [
+      {
+        "to": "U_LEHEL",
+        "distance": 0.6,
+        "time": 2,
+        "price_estimate": 1.1
+      }
+    ]
+  },
+  {
+    "id": "U_SENDLINGER_TOR_U12",
+    "name": "Sendlinger Tor",
+    "lat": 48.1336,
+    "lon": 11.5669,
+    "children": [
+      "U1",
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_FRAUNHOFERSTRASSE",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.2
+      }
+    ]
+  },
+  {
+    "id": "U_SENDLINGER_TOR_U36",
+    "name": "Sendlinger Tor",
+    "lat": 48.133607797341,
+    "lon": 11.5667,
+    "children": [
+      "U3",
+      "U6"
+    ],
+    "neighbors": [
+      {
+        "to": "U_MARIENPLATZ",
+        "distance": 0.9,
+        "time": 3,
+        "price_estimate": 1.4
+      },
+      {
+        "to": "U_GOETHEPLATZ",
+        "distance": 0.5,
+        "time": 1,
+        "price_estimate": 0.9
+      }
+    ]
+  },
+  {
+    "id": "U_SCHEIDPLATZ_U2",
+    "name": "Scheidplatz",
+    "lat": 48.174,
+    "lon": 11.572,
+    "children": [
+      "U2"
+    ],
+    "neighbors": [
+      {
+        "to": "U_HOHENZOLLERNPLATZ",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      },
+      {
+        "to": "U_MILBERTSHOFEN",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      }
+    ]
+  },
+  {
+    "id": "U_SCHEIDPLATZ_U3",
+    "name": "Scheidplatz",
+    "lat": 48.174307797341,
+    "lon": 11.5718,
+    "children": [
+      "U3"
+    ],
+    "neighbors": [
+      {
+        "to": "U_BONNER_PLATZ",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_PETUELRING",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      }
+    ]
+  },
+  {
+    "id": "U_OEZ_U1",
+    "name": "Olympia-Einkaufszentrum",
+    "lat": 48.182,
+    "lon": 11.534,
+    "children": [
+      "U1"
+    ],
+    "neighbors": [
+      {
+        "to": "U_GEORG_BRAUCHLE_RING",
+        "distance": 0.7,
+        "time": 2,
+        "price_estimate": 1.1
+      }
+    ]
+  },
+  {
+    "id": "U_OEZ_U3",
+    "name": "Olympia-Einkaufszentrum",
+    "lat": 48.182307797341004,
+    "lon": 11.5338,
+    "children": [
+      "U3"
+    ],
+    "neighbors": [
+      {
+        "to": "U_OBERWIESENFELD",
+        "distance": 0.8,
+        "time": 2,
+        "price_estimate": 1.2
+      },
+      {
+        "to": "U_MOOSACHER_ST_MARTINS_PLATZ",
+        "distance": 0.9,
+        "time": 2,
+        "price_estimate": 1.3
+      }
+    ]
+  },
+  {
+    "id": "U_OSTBAHNHOF",
+    "name": "Ostbahnhof",
+    "lat": 48.127100797341,
+    "lon": 11.604485,
+    "children": [
+      "U5"
+    ],
+    "neighbors": [
+      {
+        "to": "U_MAX_WEBER_PLATZ",
+        "distance": 1.1,
+        "time": 3,
+        "price_estimate": 1.5
+      },
+      {
+        "to": "U_INNSBRUCKER_RING_U5",
+        "distance": 1.6,
+        "time": 3,
+        "price_estimate": 1.5
+      },
+      {
+        "to": "S_OSTBAHNHOF",
+        "distance": 0,
+        "time": 5,
+        "price_estimate": 0
+      }
+    ]
+  }
+]
